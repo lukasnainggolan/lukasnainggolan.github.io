@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="{{ site.locale | default: 'en-US' | escape }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% unless page.is_home %}{{ page.title | escape }} · {% endunless %}{{ site.title | escape }}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta name="theme-color" content="#F7F2E9">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/earth-home.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-name" href="{{ '/' | relative_url }}">{{ site.name | escape }}</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}"{% if page.is_home %} aria-current="page"{% endif %}>Home</a>
+          <a href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% endif %}>Research</a>
+          {% if site.homepage.cv_path and site.homepage.cv_path != '' %}<a href="{{ site.homepage.cv_path | relative_url }}">CV</a>{% endif %}
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page" tabindex="-1">
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.is_home %}
+        <p class="subtitle">{{ site.homepage.role | escape }} <span aria-hidden="true">·</span> {{ site.homepage.discipline | escape }}</p>
+        {% if site.author.employer and site.author.employer != '' %}<p class="affiliation">{{ site.author.employer | escape }}</p>{% endif %}
+        {% if site.homepage.announcement and site.homepage.announcement != '' %}
+          <aside class="announcement" aria-label="Announcement">{{ site.homepage.announcement | escape }}</aside>
+        {% endif %}
+        <div class="bio-grid{% if site.homepage.show_avatar %} has-portrait{% endif %}">
+          <div class="bio-copy">
+            <div class="prose">{{ content }}</div>
+            {% if site.author.email and site.author.email != '' %}<p class="email">Email: <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a></p>{% endif %}
+            {% if site.author.googlescholar or site.author.linkedin or site.author.github %}
+              <nav class="profile-links" aria-label="Academic and professional profiles">
+                {% if site.author.googlescholar and site.author.googlescholar != '' %}<a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>{% endif %}
+                {% if site.author.linkedin and site.author.linkedin != '' %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin | escape }}/">LinkedIn</a>{% endif %}
+                {% if site.author.github and site.author.github != '' %}<a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>{% endif %}
+              </nav>
+            {% endif %}
+          </div>
+          {% if site.homepage.show_avatar %}<img class="portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Portrait of {{ site.name | escape }}" width="184" height="224">{% endif %}
+        </div>
+      {% else %}
+        <div class="prose research-copy">{{ content }}</div>
+      {% endif %}
+    </main>
+  </body>
+</html>
