@@ -8,15 +8,15 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Lukas Bonar Nainggolan / PhD Candidate - Behavioral and Experimental Economics"
+site_theme               : "dirt" # Earth-tone fallback for the other Academic Pages layouts.
+title                    : "Lukas Bonar Nainggolan"
 title_separator          : "-"
 name                     : &name "Lukas Bonar Nainggolan"
-description              : &description "PhD Candidate - Behavioral and Experimental Economics"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Lukas Bonar Nainggolan — PhD Candidate in Behavioral and Experimental Economics"
 url                      : https://lukasnainggolan.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "lukasnainggolan.github.io"
+repository               : "lukasnainggolan/lukasnainggolan.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,24 +24,24 @@ repository               : "lukasnainggolan.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : *name
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : *description
+  location         : "" # Add your city and country if you wish.
+  employer         : "" # Add your university or research institution.
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "" # Add your academic email to show an Email link.
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "" # Add your own full Google Scholar profile URL.
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : "" # Add your own full ORCID URL.
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : ""
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -51,13 +51,13 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "lukasnainggolan"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : ""
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -81,6 +81,15 @@ author:
   xing             : # Username
   youtube          : # Username
   zhihu            : # Username
+
+# Custom homepage: used by _layouts/earth-home.html, supplied in this package.
+# Colors and fonts are in assets/css/earth-home.css.
+homepage:
+  role: "PhD Candidate"
+  discipline: "Behavioral & Experimental Economics"
+  show_avatar: false # Change to true after adding your own images/profile.png.
+  announcement: "" # Optional: add a genuine announcement; blank hides the banner.
+  cv_path: "" # Upload files/cv.pdf, then set this to "/files/cv.pdf".
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
