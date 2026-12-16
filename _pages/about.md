@@ -9,12 +9,10 @@ redirect_from:
   - /about.html
 ---
 
-I am a last-year PhD candidate in Business Economics Group at Wageningen University and Research. I will finish and enter the job market in the end of 2027.
+I am a final-year PhD candidate in the Business Economics Group at Wageningen University & Research. I expect to complete my PhD and enter the job market in late 2027.
 
-My research interest mainly lie in behavioral economics, to observe it in an economic experiment and incorporate it in economic modeling. 
+My research lies in behavioral and experimental economics. I use economic experiments to understand how people make decisions and incorporate behavioral insights into economic models of decision-making.
 
-Currently, I am applying my research interest in designing contracts and ownership structures between farmers and processor in bioeconomy. 
+My current work focuses on cooperative behavior in public goods games and on risk preferences. I have developed a framed impure public goods game to study the effects of collective agreement and descriptive norms in a farming context. I also examine how risk preferences, cooperative preferences, and descriptive norms influence farmers’ decisions to participate in sustainable practices.
 
-<!-- Add your university, a short research overview, and an optional personal
-sentence here. These details were not supplied, so they have not been invented.
-You can use ordinary Markdown links, for example [University](https://...). -->
+I apply these insights to the design of contract and ownership structures in the bioeconomy. Through my involvement in the [C4B project](https://www.c4b-project.eu/), I contribute to the development of bio-based business models in Europe.
