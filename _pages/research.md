@@ -87,7 +87,7 @@ author_profile: false
 </section>
 
 <section class="journal-articles" aria-labelledby="journal-articles-heading">
-  <h2 id="journal-articles-heading">Working paper</h2>
+  <h2 id="journal-articles-heading" style="margin-top: 24px;">Working paper</h2>
 
   <!-- Copy this entire details block to add another article. -->
  <div class="paper">
@@ -103,7 +103,7 @@ author_profile: false
 </section>
 
 <section class="journal-articles" aria-labelledby="journal-articles-heading">
-  <h2 id="journal-articles-heading">Ongoing work</h2>
+  <h2 id="journal-articles-heading" style="margin-top: 24px;">Ongoing work</h2>
   
 <div class="paper">
   <strong>Incorporating behavioral factors into an economic decision-making model to optimize contract and ownership structures</strong>
