@@ -87,7 +87,7 @@ author:
 homepage:
   role: "PhD Candidate"
   discipline: "Behavioral & Experimental Economics"
-  show_avatar: false # Change to true after adding your own images/profile.png.
+  show_avatar: true # Change to true after adding your own images/profile.png.
   announcement: "" # Optional: add a genuine announcement; blank hides the banner.
   cv_path: "" # Upload files/cv.pdf, then set this to "/files/cv.pdf".
 
