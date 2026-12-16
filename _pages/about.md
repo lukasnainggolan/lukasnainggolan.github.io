@@ -13,6 +13,6 @@ I am a final-year PhD candidate in the Business Economics Group at Wageningen Un
 
 My research lies in behavioral and experimental economics. I use economic experiments to understand how people make decisions and incorporate behavioral insights into economic models of decision-making.
 
-My current work focuses on cooperative behavior in public goods games and on risk preferences. I have developed a framed impure public goods game to study the effects of collective agreement and descriptive norms in a farming context. I also examine how risk preferences, cooperative preferences, and descriptive norms influence farmers’ decisions to participate in sustainable practices.
+In my current work, I use a framed impure public goods game that I developed to examine how collective agreements and descriptive norms shape cooperation in a farming context. I also use economic modeling to examine how risk preferences, cooperative preferences, and descriptive norms influence farmers’ participation in sustainable practices.
 
 I apply these insights to the design of contract and ownership structures in the bioeconomy. Through my involvement in the [C4B project](https://www.c4b-project.eu/), I contribute to the development of bio-based business models in Europe.
