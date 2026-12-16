@@ -82,8 +82,7 @@ author_profile: false
     <div class="paper-abstract">
       <p><strong>Abstract.</strong> This study investigates the link between risk preferences of agricultural students and their willingness to become a farmer. We conducted an incentivized experiment with 577 students of an agricultural university in Indonesia. Discriminating between alternative theories of decision-making under risk, we find that students' risk preferences behave in accordance with cumulative prospect theory, but risk preferences are not predictive of students' willingness to become a farmer. Framing the experimental lottery task in either an agricultural or a general entrepreneurship context does not alter the predictive power for the willingness to become a farmer. Our results contribute to the debates on risk and farm generational renewal, as well as the (lack of) parallelism in behavioral field experiments.</p>
     </div>
-    </div>
-  </details>
+    </details>
 
 </section>
 
@@ -99,7 +98,6 @@ author_profile: false
 <div class="paper">
   <strong>Stress-testing a bio-based business model with experts and an AI agent</strong>
   <span class="paper-authors">Under review</span>
-</div>
 </div>
 
 </section>
