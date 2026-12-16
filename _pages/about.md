@@ -9,6 +9,8 @@ redirect_from:
   - /about.html
 ---
 
+show_avatar: true
+
 I am a final-year PhD candidate in the Business Economics Group at Wageningen University & Research. I expect to complete my PhD and enter the job market in late 2027.
 
 My research lies in behavioral and experimental economics. I use economic experiments to understand how people make decisions and incorporate behavioral insights into economic models of decision-making.
